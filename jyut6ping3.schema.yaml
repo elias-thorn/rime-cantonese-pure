@@ -66,7 +66,6 @@ engine:
     - simplifier@emoji_cantonese_suggestion
     - simplifier
     - simplifier@variants_hk
-    - simplifier@trad_tw
     - uniquifier
     - reverse_lookup_filter@jyut6ping3_reverse_lookup
 
@@ -99,10 +98,6 @@ translator:
 variants_hk:
   option_name: variants_hk
   opencc_config: t2hkf.json
-
-trad_tw:
-  option_name: trad_tw
-  opencc_config: t2tw.json
 
 emoji_cantonese_suggestion:
   opencc_config: emoji_cantonese.json
