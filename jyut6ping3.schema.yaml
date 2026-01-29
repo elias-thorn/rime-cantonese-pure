@@ -28,8 +28,8 @@ switches:
     states: [粵, 英]
   - name: full_shape
     states: [半角, 全角]
-  - options: [noop, variants_hk, trad_tw, simplification]
-    states: [傳統漢字, 香港傳統漢字, 臺灣傳統漢字, 大陆简化汉字]
+  - options: [noop, variants_hk, simplification]
+    states: [傳統漢字, 香港傳統漢字, 大陆简化汉字]
     # 修改下面箭嘴指住嘅數字以改變預設用字（數字 [0, 1, 2, 3] 分別對應上表）
     #    例如「reset: 0」會將用字預設為 OpenCC 傳統漢字，如此類推
     # Edit the number indicated by the arrow below to change the default character style
