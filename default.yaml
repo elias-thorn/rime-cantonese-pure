@@ -16,7 +16,7 @@ switcher:
     - zh_hans
   fold_options: true
   abbreviate_options: true
-  option_list_separator: "／"
+  option_list_separator: "｜"
 
 punctuator:
   full_shape:
@@ -90,6 +90,7 @@ punctuator:
 key_binder:
   bindings:
     # Emacs style
+    - { when: composing, accept: Control+u, send: Escape }
     - { when: composing, accept: Control+p, send: Up }
     - { when: composing, accept: Control+n, send: Down }
     - { when: composing, accept: Control+b, send: Left }
@@ -97,10 +98,7 @@ key_binder:
     - { when: composing, accept: Control+a, send: Home }
     - { when: composing, accept: Control+e, send: End }
     - { when: composing, accept: Control+d, send: Delete }
-    - { when: composing, accept: Control+k, send: Shift+Delete }
     - { when: composing, accept: Control+h, send: BackSpace }
-    - { when: composing, accept: Control+g, send: Escape }
-    - { when: composing, accept: Control+bracketleft, send: Escape }
     - { when: composing, accept: Alt+v, send: Page_Up }
     - { when: composing, accept: Control+v, send: Page_Down }
     # move by word
@@ -113,15 +111,11 @@ key_binder:
     - { when: paging, accept: comma, send: Page_Up }
     - { when: has_menu, accept: period, send: Page_Down }
     # hotkey switch
-    - { when: always, accept: Control+Shift+1, select: .next }
-    - { when: always, accept: Control+Shift+2, toggle: ascii_mode }
-    - { when: always, accept: Control+Shift+4, toggle: simplification }
-    - { when: always, accept: Control+Shift+5, toggle: extended_charset }
-    - { when: always, accept: Control+Shift+exclam, select: .next }
-    - { when: always, accept: Control+Shift+at, toggle: ascii_mode }
-    - { when: always, accept: Control+Shift+dollar, toggle: simplification }
-    - { when: always, accept: Control+Shift+percent, toggle: extended_charset }
-    - { when: always, accept: Control+period, toggle: ascii_punct }
+    - { when: always, accept: Control+Shift+4, toggle: simplification } # 切換「繁簡轉換」
+    - { when: always, accept: Control+Shift+5, toggle: extended_charset } # 切換「增廣字符集」
+    - { when: always, accept: Control+Shift+dollar, toggle: simplification } # 切換「繁簡轉換」
+    - { when: always, accept: Control+Shift+percent, toggle: extended_charset } # 切換「增廣字符集」
+    - { when: always, accept: Control+period, toggle: ascii_punct } # 切換「中西文標點」
 
 recognizer:
   patterns:
