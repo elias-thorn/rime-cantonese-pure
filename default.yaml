@@ -3,16 +3,6 @@
 
 config_version: "0.38"
 
-schema_list:
-  - schema: luna_pinyin
-  - schema: luna_pinyin_simp
-  - schema: luna_pinyin_fluency
-  - schema: bopomofo
-  - schema: bopomofo_tw
-  - schema: cangjie5
-  - schema: stroke
-  - schema: terra_pinyin
-
 switcher:
   caption: 〔方案選單〕
   hotkeys:
@@ -24,13 +14,9 @@ switcher:
     - extended_charset
     - zh_hant
     - zh_hans
-    - zh_hant_tw
   fold_options: true
   abbreviate_options: true
   option_list_separator: "／"
-
-menu:
-  page_size: 5
 
 punctuator:
   full_shape:
