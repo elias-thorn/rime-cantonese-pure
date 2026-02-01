@@ -4,7 +4,7 @@
 config_version: "0.38"
 
 switcher:
-  caption: 〔方案選單〕
+  caption: 〔粵拼設定〕
   hotkeys:
     - Control+Escape
   save_options:
