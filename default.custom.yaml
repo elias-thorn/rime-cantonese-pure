@@ -1,8 +1,0 @@
-__patch:
-  # Rx: cantonese:default: {
-  - patch/+:
-      installed_from: rime-cantonese
-      schema_list:
-        - schema: jyut6ping3
-      menu/page_size: 10
-# }
