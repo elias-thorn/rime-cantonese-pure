@@ -3,6 +3,11 @@
 
 config_version: "0.38"
 
+schema_list:
+  - schema: jyut6ping3
+menu:
+  page_size: 10
+
 switcher:
   caption: 〔粵拼設定〕
   hotkeys:
